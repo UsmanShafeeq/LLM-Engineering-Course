@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+torch
+transformers
+datasets
+langchain
+llama-index
+fastapi
+uvicorn
+jupyter
